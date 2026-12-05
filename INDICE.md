@@ -25,6 +25,7 @@
 
 - [SO · material](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/material) — resúmenes, parciales y screenshots de Discord.
 - [FTC · material](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/FTC/material) — parciales, fotos y ejercicios de lógica.
+- [INGE3 · material](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/INGE3/material) — resumen de parcial, preguntas respondidas y métricas.
 
 ## Correlativas y materias relacionadas
 

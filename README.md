@@ -9,7 +9,7 @@ Material y resoluciones de cuarto año (UNLP).
 
 ## Contenido
 
-- `FTC` — práctica y teoría.
+- `FTC` — práctica, teoría y [material extra de Discord](FTC/material/): parciales, fotos y ejercicios de lógica.
 - `INGE3` — prácticas de administración, calidad y auditoría.
 - `SO` — prácticas, teóricas, [resumen cavernícola + PDF](SO/resumen_cavernicola/README.md) y [material extra de Discord](SO/material/).
 - `deeplearning` — redes neuronales y perceptrones en Python.

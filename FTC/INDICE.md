@@ -12,6 +12,14 @@
 - `material/parciales/` — 4 fotos de parciales.
 - `material/screenshots/` — 11 ejercicios de lógica: pasaporte, completitud, validez, axiomas, interpretaciones, fórmulas válidas, equivalencias, reglas de inferencia y axiomas 1–3.
 
+## Parciales
+
+- [Parciales FTC segunda parte (PDF)](material/Parciales_FTC_Segunda_Parte.pdf)
+- [Foto parcial 1](material/parciales/foto_parcial_1.jpg)
+- [Foto parcial 2](material/parciales/foto_parcial_2.jpg)
+- [Foto parcial 3](material/parciales/foto_parcial_3.jpg)
+- [Foto parcial 4](material/parciales/foto_parcial_4.jpg)
+
 ## Correlativas
 
 - `SI308` — Matemática 3 — [Mate 3](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Mate3/INDICE.md)

@@ -24,6 +24,13 @@
 - `material/parciales/` — parciales 2022/2023.
 - `material/screenshots/` — 13 capturas: estados, virtualización, Docker/Podman, cgroups, memoria y seguridad.
 
+## Parciales
+
+- [Preguntas de práctica](material/preguntas.pdf)
+- [Parcial 2022 - 2.ª fecha](material/parciales/Parcial_2022_2da_fecha.png)
+- [Parcial 2023 - 1.ª fecha](material/parciales/Parcial_2023_1ra_fecha.png)
+- [Parcial 2023 - 2.ª fecha](material/parciales/Parcial_2023_2da_fecha.png)
+
 ## Correlativas
 
 - `SI304` — Redes y Comunicaciones — [Redes](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Redes/INDICE.md)

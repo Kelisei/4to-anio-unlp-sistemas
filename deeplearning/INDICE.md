@@ -22,6 +22,15 @@
 - `material/enunciados/` — `APP2022_Tema1.pdf` y `APP2022_Tema2.pdf`.
 - `material/parciales/` — 4 fotos de exámenes (2023 y parcial 1-2).
 
+## Parciales
+
+- [Resoluciones de parciales](material/Resoluciones_Parciales.pdf)
+- [Enunciado APP2022 Tema 1](material/enunciados/APP2022_Tema1.pdf)
+- [Enunciado APP2022 Tema 2](material/enunciados/APP2022_Tema2.pdf)
+- [Carpeta de fotos de parciales](material/parciales/)
+- [2023 - 1.ª fecha](material/parciales/2023_1ra_fecha.jpg)
+- [Parcial 1-2](material/parciales/parcial_1_2.jpg)
+
 ## Correlativas
 
 Sin correlativas previas registradas.

@@ -13,6 +13,11 @@
 - `material/Preguntas_Parciales_Respondidas.pdf` — preguntas respondidas (17 págs.).
 - `material/conversion_metricas.png` — conversión de métricas.
 
+## Parciales
+
+- [Preguntas de parciales respondidas](material/Preguntas_Parciales_Respondidas.pdf)
+- [Resumen de parcial IS3](material/Resumen_Parcial_IS3.pdf)
+
 ## Correlativas
 
 - `SI308` — Matemática 3 — [Mate 3](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Mate3/INDICE.md)

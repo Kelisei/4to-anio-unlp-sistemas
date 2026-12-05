@@ -52,6 +52,10 @@ Resumen de **Sistemas Operativos** armado a partir del PDF “Resumen del Resume
 
 El PDF original tenía errores de precisión importantes: `cpu.shares` como porcentaje, trap-and-emulate “con hardware”, ASLR sin heap, capas de Docker, PID en pods, etc. Todo está corregido en el contenido y listado en el apéndice 09.
 
+## Material extra
+
+- [Parciales, resúmenes y screenshots](../material/) — material de Discord #sistema-operativos.
+
 ---
 
 Parte del [índice de la facultad](https://github.com/Kelisei/facultad) · [4to año](https://github.com/Kelisei/4to-anio-unlp-sistemas).

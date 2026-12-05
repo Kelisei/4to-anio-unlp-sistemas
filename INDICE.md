@@ -21,6 +21,10 @@
 | `SI409` | Matemática 4 | — | [SI409](https://github.com/Kelisei/mate-4-proyecto/blob/main/INDICE.md) |
 | `S0408` | DSSD | — | [S0408](https://github.com/Kelisei/DSSD/blob/main/INDICE.md) |
 
+## Material extra
+
+- [SO · material](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/material) — resúmenes, parciales y screenshots de Discord.
+
 ## Correlativas y materias relacionadas
 
 Cada materia de este año enlaza a su repo o carpeta; las que tienen repo propio tienen `INDICE.md` con su lugar en el plan.

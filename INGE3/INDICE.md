@@ -4,19 +4,20 @@
 
 [← Índice del año](../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `Práctica 1 – Administración de Proyectos y Costos.pdf`
-- `Práctica 2 – Calidad de Software.pdf`
-- `Práctica 3 – Auditoría y Peritaje de Sistemas.pdf`
-- `material/Resumen_Parcial_IS3.pdf` — resumen de parcial (56 págs.).
-- `material/Preguntas_Parciales_Respondidas.pdf` — preguntas respondidas (17 págs.).
-- `material/conversion_metricas.png` — conversión de métricas.
+- [Resumen de parcial IS3](material/Resumen_Parcial_IS3.pdf)
 
-## Parciales
+## Prácticas
+
+- [Práctica 1 - Administración de Proyectos y Costos](Pr%C3%A1ctica%201%20%E2%80%93%20Administraci%C3%B3n%20de%20Proyectos%20y%20Costos.pdf)
+- [Práctica 2 - Calidad de Software](Pr%C3%A1ctica%202%20%E2%80%93%20Calidad%20de%20Software.pdf)
+- [Práctica 3 - Auditoría y Peritaje de Sistemas](Pr%C3%A1ctica%203%20%E2%80%93%20Auditor%C3%ADa%20y%20Peritaje%20de%20Sistemas.pdf)
+
+## Material útil
 
 - [Preguntas de parciales respondidas](material/Preguntas_Parciales_Respondidas.pdf)
-- [Resumen de parcial IS3](material/Resumen_Parcial_IS3.pdf)
+- [Conversión de métricas](material/conversion_metricas.png)
 
 ## Correlativas
 

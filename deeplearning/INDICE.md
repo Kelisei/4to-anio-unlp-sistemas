@@ -4,23 +4,31 @@
 
 [← Índice del año](../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `ClassNeuronaGral.py`, `ClassNeuronaLineal.py`, `ClassPerceptron.py`, `ClassRNMulticlase.py` — clases de redes neuronales.
-- `practica1.ipynb` a `practica6.ipynb` — prácticas.
-- `tp/` — trabajo práctico.
-- `csv/` — datasets.
-- `intro_python.ipynb`, `common.py`, `utils.py`, `tf_util.py`, `grafica.py`, `imagen.py` — apoyo.
-- `cuestionario2.ipynb` — cuestionario.
+- [Resumen](material/Resumen.odt)
+- [Fórmulas y cositas](material/Formulas_y_Cositas.pdf)
+- [Cuestionario de CNN 2024](material/Cuestionario_CNN_2024.pdf)
 
-## Material extra
+## Prácticas
 
-- `material/Resoluciones_Parciales.pdf` — resoluciones (41 págs.).
-- `material/Formulas_y_Cositas.pdf` — fórmulas (10 págs.).
-- `material/Resumen.odt` — resumen.
-- `material/Cuestionario_CNN_2024.pdf` — cuestionario de redes convolucionales.
-- `material/enunciados/` — `APP2022_Tema1.pdf` y `APP2022_Tema2.pdf`.
-- `material/parciales/` — 4 fotos de exámenes (2023 y parcial 1-2).
+- [Práctica 1](practica1.ipynb)
+- [Práctica 2](practica2.ipynb)
+- [Práctica 3](practica3.ipynb)
+- [Práctica 4](practica4.ipynb)
+- [Práctica 5](practica5.ipynb)
+- [Práctica 6](practica6.ipynb)
+- [Trabajo práctico](tp/)
+- [Introducción a Python](intro_python.ipynb)
+- [Datasets](csv/)
+
+## Código útil
+
+- [Neurona general](ClassNeuronaGral.py)
+- [Neurona lineal](ClassNeuronaLineal.py)
+- [Perceptrón](ClassPerceptron.py)
+- [Red neuronal multiclase](ClassRNMulticlase.py)
+- [Utilidades](utils.py)
 
 ## Parciales
 

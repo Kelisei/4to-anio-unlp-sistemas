@@ -4,17 +4,21 @@
 
 [← Índice del año](../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `Teoría/` — material teórico.
-- `Practica/` — prácticas.
-- `material/Parciales_FTC_Segunda_Parte.pdf` — parciales de la segunda parte (25 págs.).
-- `material/parciales/` — 4 fotos de parciales.
-- `material/screenshots/` — 11 ejercicios de lógica: pasaporte, completitud, validez, axiomas, interpretaciones, fórmulas válidas, equivalencias, reglas de inferencia y axiomas 1–3.
+- [Teoría/](Teor%C3%ADa/) — material teórico.
+
+## Prácticas
+
+- [Practica/](Practica/) — prácticas de la materia.
+
+## Material útil
+
+- [Ejercicios de lógica](material/screenshots/)
+- [Parciales segunda parte (PDF)](material/Parciales_FTC_Segunda_Parte.pdf)
 
 ## Parciales
 
-- [Parciales FTC segunda parte (PDF)](material/Parciales_FTC_Segunda_Parte.pdf)
 - [Foto parcial 1](material/parciales/foto_parcial_1.jpg)
 - [Foto parcial 2](material/parciales/foto_parcial_2.jpg)
 - [Foto parcial 3](material/parciales/foto_parcial_3.jpg)
